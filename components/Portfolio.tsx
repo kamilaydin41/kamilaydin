@@ -20,9 +20,20 @@ export default function Portfolio() {
     try {
       const res = await fetch('/api/contact', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...data, lang}) });
       const json = await res.json();
-      if (!res.ok) throw new Error(json.error || 'send_failed');
+      if (!res.ok) {
+        const subject = String(data.subject || 'Web sitesi iletişim mesajı');
+        const body = `Ad: ${data.name || ''}%0D%0AE-posta: ${data.email || ''}%0D%0A%0D%0AMesaj:%0D%0A${encodeURIComponent(String(data.message || ''))}`;
+        window.location.href = `mailto:kamilaydin41@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+        setStatus(t.mailFallback);
+        return;
+      }
       setStatus(t.success); form.reset();
-    } catch { setStatus(t.error); }
+    } catch {
+      const subject = String(data.subject || 'Web sitesi iletişim mesajı');
+      const body = `Ad: ${data.name || ''}%0D%0AE-posta: ${data.email || ''}%0D%0A%0D%0AMesaj:%0D%0A${encodeURIComponent(String(data.message || ''))}`;
+      window.location.href = `mailto:kamilaydin41@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+      setStatus(t.mailFallback);
+    }
     finally { setBusy(false); }
   }
 
@@ -45,7 +56,7 @@ export default function Portfolio() {
 
     <section className="section experience-section" id="experience"><div className="section-kicker"><span>04 / {t.nav[3].toUpperCase()}</span><span className="kicker-line"/></div><div className="experience-layout"><div><h2>{t.experienceTitle}</h2><p className="experience-lead">{t.credentialsText}</p><div className="credential"><span className="credential-icon"><GraduationCap/></span><div><b>{t.credentials}</b><p>{lang==='tr'?'Sakarya Üniversitesi':'Sakarya University'} · {lang==='tr'?'Elektronik Öğretmenliği ve Bilişim Teknolojileri':'Electronics Education & Information Technologies'}</p></div></div></div><div className="timeline">{t.timeline.map((item,i)=><div className="timeline-item" key={item[0]}><span className="timeline-dot"/><span className="timeline-date">{item[0]}</span><div><h3>{item[1]}</h3><p>{item[2]}</p></div></div>)}</div></div><div className="collab-band"><span>LET’S CREATE SOMETHING MEANINGFUL</span><div><h3>{t.collab}</h3><p>{t.collabText}</p></div><a href="#contact"><ArrowUpRight/></a></div></section>
 
-    <section className="section contact-section" id="contact"><div className="section-kicker"><span>05 / {t.nav[4].toUpperCase()}</span><span className="kicker-line"/></div><div className="contact-layout"><div className="contact-copy"><p className="overline">START A CONVERSATION</p><h2>{t.contactTitle}</h2><p>{t.contactText}</p><div className="contact-direct"><span className="direct-icon"><Send size={17}/></span><div><small>PROFESSIONAL NETWORK</small><a href="https://tr.linkedin.com/posts/kamil-aydin_robkodturkiye-robkod-robotikkodlama-activity-7317667088263716864-nkUm" target="_blank" rel="noreferrer">LinkedIn üzerinden bağlantı kur <ArrowUpRight size={14}/></a></div></div></div><form className="contact-form" onSubmit={submit}><div className="form-row"><label>{t.name}<input name="name" required minLength={2} maxLength={100} placeholder=""/></label><label>{t.email}<input name="email" type="email" required maxLength={200} placeholder=""/></label></div><label>{t.subject}<input name="subject" required minLength={3} maxLength={150}/></label><label>{t.message}<textarea name="message" required minLength={10} maxLength={4000} rows={5}/></label><label className="honeypot" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off"/></label><button className="button button-primary submit-button" disabled={busy}>{busy?t.sending:t.send}<ArrowUpRight size={17}/></button>{status&&<p className="form-status" role="status">{status}</p>}<p className="privacy-note">Your details are used only to respond to your message.</p></form></div></section>
+    <section className="section contact-section" id="contact"><div className="section-kicker"><span>05 / {t.nav[4].toUpperCase()}</span><span className="kicker-line"/></div><div className="contact-layout"><div className="contact-copy"><p className="overline">START A CONVERSATION</p><h2>{t.contactTitle}</h2><p>{t.contactText}</p><div className="contact-direct"><span className="direct-icon"><Send size={17}/></span><div><small>PROFESSIONAL NETWORK</small><a href="https://www.linkedin.com/in/kamil-aydin/" target="_blank" rel="noreferrer">LinkedIn üzerinden bağlantı kur <ArrowUpRight size={14}/></a><a href="mailto:kamilaydin41@gmail.com">kamilaydin41@gmail.com <ArrowUpRight size={14}/></a></div></div></div><form className="contact-form" onSubmit={submit}><div className="form-row"><label>{t.name}<input name="name" required minLength={2} maxLength={100} placeholder=""/></label><label>{t.email}<input name="email" type="email" required maxLength={200} placeholder=""/></label></div><label>{t.subject}<input name="subject" required minLength={3} maxLength={150}/></label><label>{t.message}<textarea name="message" required minLength={10} maxLength={4000} rows={5}/></label><label className="honeypot" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off"/></label><button className="button button-primary submit-button" disabled={busy}>{busy?t.sending:t.send}<ArrowUpRight size={17}/></button>{status&&<p className="form-status" role="status">{status}</p>}<p className="privacy-note">Your details are used only to respond to your message.</p></form></div></section>
 
     <footer className="footer"><a className="brand" href="#top"><span className="brand-mark">KA<span>.</span></span><span className="brand-name">KAMİL AYDIN<small>EDUCATOR · INNOVATOR</small></span></a><p>{t.footer}</p><div className="footer-right"><a href="https://www.robkod.org/" target="_blank" rel="noreferrer">ROBKOD <ArrowUpRight size={13}/></a><a href="https://izmiteml.meb.k12.tr/" target="_blank" rel="noreferrer">İZMİT MTAL <ArrowUpRight size={13}/></a><span>© {new Date().getFullYear()} Kamil Aydın</span></div></footer>
   </main>;

@@ -38,4 +38,14 @@ Import this folder as a new GitHub repository, then import that repository into 
 
 ## Notes
 
-Version: 1.0.2 (approved portrait integrated; contact inbox configured). Public achievements are described as team achievements under mentorship, not as individual awards. The project cards are portfolio summaries and do not imply that live demo links are already configured.
+Version: 1.0.4 (portfolio gallery curated to Kodlantiring, e-Kodlantiring, PARS Robot Team and ROBKOD). Public achievements are described as team achievements under mentorship, not as individual awards. The project cards are portfolio summaries and do not imply that live demo links are already configured.
+
+
+## Contact behavior
+
+The contact form sends through Resend when the three server-side environment variables are configured. If the mail service is not configured or temporarily unavailable, the form opens the visitor's default email app with a prepared message addressed to `kamilaydin41@gmail.com`. The visitor must press Send in their email app. GitHub and Vercel are deployment tools and are not presented as portfolio projects.
+
+
+## Featured projects
+
+The portfolio gallery features only Kodlantiring, e-Kodlantiring, PARS Robot Team and ROBKOD. GitHub and Vercel are deployment platforms, not portfolio projects.
