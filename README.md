@@ -53,3 +53,7 @@ The portfolio gallery features only Kodlantiring, e-Kodlantiring, PARS Robot Tea
 
 ### v1.0.5
 - İletişim formunun Türkçe dil metinlerine mailFallback eklendi; TypeScript derleme hatası giderildi.
+
+
+## v1.0.6
+- Contact form no longer opens the visitor’s local email application. Messages are sent through the website API using Resend; configuration errors are shown on the page.

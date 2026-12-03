@@ -21,18 +21,12 @@ export default function Portfolio() {
       const res = await fetch('/api/contact', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...data, lang}) });
       const json = await res.json();
       if (!res.ok) {
-        const subject = String(data.subject || 'Web sitesi iletişim mesajı');
-        const body = `Ad: ${data.name || ''}%0D%0AE-posta: ${data.email || ''}%0D%0A%0D%0AMesaj:%0D%0A${encodeURIComponent(String(data.message || ''))}`;
-        window.location.href = `mailto:kamilaydin41@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
-        setStatus(t.mailFallback);
+        setStatus(t.error);
         return;
       }
       setStatus(t.success); form.reset();
     } catch {
-      const subject = String(data.subject || 'Web sitesi iletişim mesajı');
-      const body = `Ad: ${data.name || ''}%0D%0AE-posta: ${data.email || ''}%0D%0A%0D%0AMesaj:%0D%0A${encodeURIComponent(String(data.message || ''))}`;
-      window.location.href = `mailto:kamilaydin41@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
-      setStatus(t.mailFallback);
+      setStatus(t.error);
     }
     finally { setBusy(false); }
   }
