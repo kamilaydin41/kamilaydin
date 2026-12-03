@@ -11,12 +11,12 @@ export const content = {
     expertiseTitle: 'Birden fazla disiplini bir araya getiren yaklaşım',
     projectsTitle: 'Fikirden ürüne dönüşen çalışmalar', projectsSub: 'Eğitim, mühendislik ve yazılımı bir araya getiren seçili proje alanları.',
     achievementsTitle: 'Öğrencilerimle birlikte elde ettiğimiz başarılar', achievementsSub: 'Ulusal ve uluslararası robotik yarışmalarda takım danışmanlığı ve proje geliştirme çalışmaları.',
-    publicationTitle: 'Yayın', publicationSubtitle: 'Ortak yazar olarak katkı sunduğum teknik kaynak.', bookTitle: 'Pico Sanatı – Raspberry Pi Pico', bookAuthors: 'Alper Köseoğlu · Bülent Yüksel · Kamil Aydın', bookMeta: 'Tenha Yayınları · 2025 · Türkçe · 66 sayfa', bookDescription: 'Raspberry Pi Pico platformunu tanıtan, mikrodenetleyici ve gömülü sistem uygulamalarına yönelik Türkçe teknik başvuru kitabı.', bookLink: 'Kitap bilgilerini incele',
+    publicationTitle: 'Yayın', publicationSubtitle: 'Ortak yazar olarak katkı sunduğum teknik kaynak.', bookTitle: 'Pico Sanatı – Raspberry Pi Pico', bookAuthors: 'Alper Köseoğlu · Bülent Yüksel · Kamil Aydın · Yasin Koçman', bookMeta: 'Tenha Yayınları · 2025 · Türkçe · 66 sayfa', bookDescription: 'Raspberry Pi Pico platformunu tanıtan, mikrodenetleyici ve gömülü sistem uygulamalarına yönelik Türkçe teknik başvuru kitabı.', bookLink: 'Kitap bilgilerini incele',
     achievements: [
-      ['2024','MRC Uluslararası Robot Olimpiyatları','PARS Robot Takımı ile 5 kategoride yarışma: 1 birincilik, 1 ikincilik, 2 üçüncülük ve 2 dördüncülük.','YUNANİSTAN · HERAKLION','https://www.robkod.org/portfolio/'],
-      ['2023','MRC Uluslararası Robot Olimpiyatları','Danışmanlığını yaptığım robot ekibi Rally kategorisinde birincilik elde etti.','YUNANİSTAN · HERAKLION','https://www.robkod.org/portfolio/'],
-      ['2022','Kodelig – Medikal Sistemler','Öğrencilerimle geliştirdiğimiz Sit-Art projesiyle birincilik.','KOCAELİ · TÜRKİYE','https://www.robkod.org/portfolio/'],
-      ['2019','13. Uluslararası MEB Robot Yarışması','İZROBOİD robotu, İnsansı Robot kategorisinde Türkiye 4.’sü oldu.','TÜRKİYE','https://izmiteml.meb.k12.tr/meb_iys_dosyalar/41/01/173805/dosyalar/2019_09/16094315_siyah_beyaz_2019.pdf']
+      ['2024','MRC Uluslararası Robot Olimpiyatları','PARS Robot Takımı ile 5 kategoride yarışma: 1 birincilik, 1 ikincilik, 2 üçüncülük ve 2 dördüncülük.','YUNANİSTAN · HERAKLION'],
+      ['2023','MRC Uluslararası Robot Olimpiyatları','Danışmanlığını yaptığım robot ekibi Rally kategorisinde birincilik elde etti.','YUNANİSTAN · HERAKLION'],
+      ['2022','Kodelig – Medikal Sistemler','Öğrencilerimle geliştirdiğimiz Sit-Art projesiyle birincilik.','KOCAELİ · TÜRKİYE'],
+      ['2019','13. Uluslararası MEB Robot Yarışması','İZROBOİD robotu, İnsansı Robot kategorisinde Türkiye 4.’sü oldu.','TÜRKİYE']
     ],
     experienceTitle: 'Deneyim ve yolculuk', contactTitle: 'Bir fikriniz mi var? Birlikte geliştirelim.',
     contactText: 'Eğitim, danışmanlık, atölye, proje ortaklığı veya teknoloji geliştirme konularında bana ulaşabilirsiniz.',
@@ -53,12 +53,12 @@ export const content = {
     aboutTitle: 'More than teaching technology — we build it together.',
     aboutText: 'My professional journey began at the intersection of electronics and information technologies. In classrooms, workshops and competitions, I guide students as they turn ideas into working prototypes and real projects. To me, education is a journey that starts with curiosity and grows through making.',
     expertiseTitle: 'Connecting disciplines through hands-on learning', projectsTitle: 'From ideas to real-world projects', projectsSub: 'Selected work combining education, engineering and software.',
-    achievementsTitle: 'Achievements built with my students', achievementsSub: 'Mentoring teams and developing projects for national and international robotics competitions.', publicationTitle: 'Publication', publicationSubtitle: 'A technical reference book I co-authored.', bookTitle: 'The Art of Pico – Raspberry Pi Pico', bookAuthors: 'Alper Köseoğlu · Bülent Yüksel · Kamil Aydın', bookMeta: 'Tenha Publishing · 2025 · Turkish · 66 pages', bookDescription: 'A Turkish technical guide introducing the Raspberry Pi Pico platform and microcontroller and embedded-systems applications.', bookLink: 'View book details',
+    achievementsTitle: 'Achievements built with my students', achievementsSub: 'Mentoring teams and developing projects for national and international robotics competitions.', publicationTitle: 'Publication', publicationSubtitle: 'A technical reference book I co-authored.', bookTitle: 'The Art of Pico – Raspberry Pi Pico', bookAuthors: 'Alper Köseoğlu · Bülent Yüksel · Kamil Aydın · Yasin Koçman', bookMeta: 'Tenha Publishing · 2025 · Turkish · 66 pages', bookDescription: 'A Turkish technical guide introducing the Raspberry Pi Pico platform and microcontroller and embedded-systems applications.', bookLink: 'View book details',
     achievements: [
-      ['2024','MRC International Robot Olympiad','With the PARS Robot Team across five categories: 1 first place, 1 second place, 2 third places and 2 fourth places.','GREECE · HERAKLION','https://www.robkod.org/portfolio/'],
-      ['2023','MRC International Robot Olympiad','The team I mentored won first place in the Rally category.','GREECE · HERAKLION','https://www.robkod.org/portfolio/'],
-      ['2022','Kodelig – Medical Systems','First place with the Sit-Art project developed with my students.','KOCAELI · TÜRKİYE','https://www.robkod.org/portfolio/'],
-      ['2019','13th International MEB Robot Competition','The İZROBOİD robot placed 4th in the Humanoid Robot category in Türkiye.','TÜRKİYE','https://izmiteml.meb.k12.tr/meb_iys_dosyalar/41/01/173805/dosyalar/2019_09/16094315_siyah_beyaz_2019.pdf']
+      ['2024','MRC International Robot Olympiad','With the PARS Robot Team across five categories: 1 first place, 1 second place, 2 third places and 2 fourth places.','GREECE · HERAKLION'],
+      ['2023','MRC International Robot Olympiad','The team I mentored won first place in the Rally category.','GREECE · HERAKLION'],
+      ['2022','Kodelig – Medical Systems','First place with the Sit-Art project developed with my students.','KOCAELI · TÜRKİYE'],
+      ['2019','13th International MEB Robot Competition','The İZROBOİD robot placed 4th in the Humanoid Robot category in Türkiye.','TÜRKİYE']
     ],
     experienceTitle: 'Experience & journey', contactTitle: 'Have an idea? Let’s build it together.', contactText: 'Feel free to reach out about education, mentoring, workshops, project partnerships or technology development.',
     name: 'Your name', email: 'Your email', subject: 'Subject', message: 'Your message', send: 'Send message', sending: 'Sending…', success: 'Your message has been sent. Thank you.', error: 'Your message could not be sent. Please check the form and try again.', footer: 'Stay curious. Design. Build. Share.',

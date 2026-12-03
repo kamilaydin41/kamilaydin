@@ -68,3 +68,8 @@ The contact form submits directly from the browser to Web3Forms. Add `NEXT_PUBLI
 - Added a bilingual Achievements & Publications section.
 - Added the co-authored book “Pico Sanatı – Raspberry Pi Pico”.
 - Added sourced 2019, 2022, 2023 and 2024 robotics competition results, carefully attributed to the student teams and mentoring role.
+
+
+## v1.0.10
+- Removed source links from the Achievements & Publications section.
+- Confirmed book author display: Alper Köseoğlu · Bülent Yüksel · Kamil Aydın.
