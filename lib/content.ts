@@ -1,0 +1,57 @@
+export const content = {
+  tr: {
+    nav: ['Hakkımda', 'Uzmanlık', 'Projeler', 'Deneyim', 'İletişim'],
+    eyebrow: 'EĞİTİMCİ  ·  YENİLİKÇİ  ·  TEKNOLOJİ TASARIMCISI',
+    headline: 'Fikirleri teknolojiye,\nteknolojiyi geleceğe dönüştürüyorum.',
+    intro: 'Bilişim teknolojileri öğretmeni, robotik ve kodlama eğitmeni, proje danışmanı ve teknoloji geliştiricisi. Öğrenen, üreten ve birlikte başaran ekipler için çalışıyorum.',
+    work: 'Çalışmalarımı keşfet', contact: 'Benimle iletişime geç',
+    stat1: '2004’ten beri eğitimde', stat2: 'Robotik ve teknoloji', stat3: 'Ulusal & uluslararası projeler',
+    aboutTitle: 'Teknolojiyi anlatmakla kalmıyor, birlikte üretiyoruz.',
+    aboutText: 'Mesleki yolculuğum elektronik ve bilişim teknolojilerinin kesişiminde başladı. Sınıfta, atölyede ve yarışma sahasında; öğrencilerin fikirlerini çalışan prototiplere ve gerçek projelere dönüştürmelerine rehberlik ediyorum. Benim için eğitim, merakla başlayan ve üretimle güçlenen bir yolculuk.',
+    expertiseTitle: 'Birden fazla disiplini bir araya getiren yaklaşım',
+    projectsTitle: 'Fikirden ürüne dönüşen çalışmalar', projectsSub: 'Eğitim, mühendislik ve yazılımı bir araya getiren seçili proje alanları.',
+    experienceTitle: 'Deneyim ve yolculuk', contactTitle: 'Bir fikriniz mi var? Birlikte geliştirelim.',
+    contactText: 'Eğitim, danışmanlık, atölye, proje ortaklığı veya teknoloji geliştirme konularında bana ulaşabilirsiniz.',
+    name: 'Adınız', email: 'E-posta adresiniz', subject: 'Konu', message: 'Mesajınız', send: 'Mesajı gönder', sending: 'Gönderiliyor…', success: 'Mesajınız başarıyla iletildi. Teşekkür ederim.', error: 'Mesaj gönderilemedi. Lütfen daha sonra tekrar deneyin veya e-posta ile ulaşın.',
+    footer: 'Merak et. Tasarla. Üret. Paylaş.',
+    expertise: [
+      ['Eğitim & Mentorluk','Bilişim teknolojileri, öğretmen eğitimleri, öğrenci mentorlugu ve uygulamalı atölyeler.','01'],
+      ['Robotik & Gömülü Sistemler','Arduino, Raspberry Pi, ESP32, sensörler, otonom robotlar ve prototipleme.','02'],
+      ['Yazılım & Eğitim Teknolojileri','Web ve mobil uygulamalar, simülatörler, öğrenme deneyimleri ve dijital ürünler.','03'],
+      ['Siber Güvenlik & Ağ','Ağ teknolojileri, Linux, temel siber güvenlik ve uygulamalı laboratuvarlar.','04'],
+      ['Tasarım & Üretim','3D tasarım, elektronik kartlar, ürün fikirleri ve maker yaklaşımı.','05'],
+      ['Proje & Yarışma Danışmanlığı','Takım kurma, teknik hazırlık, proje geliştirme ve yarışma süreçleri.','06']
+    ],
+    projects: [
+      ['PARS SUMOLAB','Robotik simülasyon','Sumo robotları için fizik, sensör ve kontrol davranışlarını deneyimlemeye yönelik simülasyon çalışması.','SIMÜLASYON'],
+      ['PARS LINE LAB','Robotik simülasyon','Çizgi izleyen robotlar için parkur, sensör ve PID kontrol deneylerini destekleyen simülatör.','SIMÜLASYON'],
+      ['KOP41','Yapay zekâ · Geri dönüşüm','Görüntü işleme ve yapay zekâ ile atık türlerini tanımaya odaklanan akıllı ayrıştırma projesi.','YAPAY ZEKÂ'],
+      ['Kodlantiring','Eğitim · Oyunlaştırma','Kodlama, yön bulma ve problem çözmeyi bir araya getiren öğrenme ve etkinlik yaklaşımı.','EĞİTİM'],
+      ['PARS Robot Takımı','Robotik · Yarışma','Öğrencilerle birlikte geliştirilen robotlar, teknik hazırlık ve ulusal/uluslararası yarışma deneyimi.','TAKIM'],
+      ['ROBKOD','Eğitim · Topluluk','Robotik ve kodlama eğitimlerinin yaygınlaştırılması, atölyeler ve proje tabanlı çalışmalar.','TOPLULUK']
+    ],
+    timeline: [
+      ['2004 — Bugün','Millî Eğitim Bakanlığı','Bilişim Teknolojileri Öğretmeni · İzmit Mesleki ve Teknik Anadolu Lisesi'],
+      ['2018 — Bugün','ROBKOD','Kurucu ekip ve yönetim çalışmaları; Bilişim Teknolojileri ve Eğitim alanında başkan yardımcılığı'],
+      ['2010’lar — Bugün','Robotik ve proje geliştirme','Öğrenci takımları, robotik atölyeler, ulusal ve uluslararası yarışmalar'],
+      ['1997 — 2004','Elektronik sektörü','Ar-Ge, üretim ve teknik servis deneyimi']
+    ],
+    credentials: 'Eğitim geçmişi', credentialsText: 'Elektronik öğretmenliği lisans eğitimi ve Bilişim Teknolojileri alanında yüksek lisans; elektronik, bilgisayar ve eğitim teknolojilerini buluşturan akademik temel.',
+    collab: 'Birlikte çalışabileceğimiz alanlar', collabText: 'Öğretmen eğitimleri · Robotik atölyeler · Proje mentorlugu · Yarışma hazırlığı · Eğitim teknolojileri · Prototip geliştirme'
+  },
+  en: {
+    nav: ['About', 'Expertise', 'Projects', 'Experience', 'Contact'], eyebrow: 'EDUCATOR  ·  INNOVATOR  ·  TECHNOLOGY DESIGNER',
+    headline: 'Turning ideas into technology,\nand technology into the future.',
+    intro: 'IT teacher, robotics and coding educator, project mentor and technology developer. I work with teams that learn, build and achieve together.',
+    work: 'Explore my work', contact: 'Get in touch', stat1: 'Teaching since 2004', stat2: 'Robotics & technology', stat3: 'National & international projects',
+    aboutTitle: 'More than teaching technology — we build it together.',
+    aboutText: 'My professional journey began at the intersection of electronics and information technologies. In classrooms, workshops and competitions, I guide students as they turn ideas into working prototypes and real projects. To me, education is a journey that starts with curiosity and grows through making.',
+    expertiseTitle: 'Connecting disciplines through hands-on learning', projectsTitle: 'From ideas to real-world projects', projectsSub: 'Selected work combining education, engineering and software.',
+    experienceTitle: 'Experience & journey', contactTitle: 'Have an idea? Let’s build it together.', contactText: 'Feel free to reach out about education, mentoring, workshops, project partnerships or technology development.',
+    name: 'Your name', email: 'Your email', subject: 'Subject', message: 'Your message', send: 'Send message', sending: 'Sending…', success: 'Your message has been sent. Thank you.', error: 'Could not send your message. Please try again later or contact me by email.', footer: 'Stay curious. Design. Build. Share.',
+    expertise: [['Education & Mentoring','IT education, teacher training, student mentoring and hands-on workshops.','01'],['Robotics & Embedded Systems','Arduino, Raspberry Pi, ESP32, sensors, autonomous robots and prototyping.','02'],['Software & EdTech','Web and mobile apps, simulators, learning experiences and digital products.','03'],['Cybersecurity & Networking','Networking, Linux, cybersecurity fundamentals and practical labs.','04'],['Design & Making','3D design, electronic boards, product ideas and maker culture.','05'],['Projects & Competition Mentoring','Team building, technical preparation, project development and competitions.','06']],
+    projects: [['PARS SUMOLAB','Robotics simulator','A simulation project for experimenting with sumo robot physics, sensors and control behavior.','SIMULATION'],['PARS LINE LAB','Robotics simulator','A simulator for line follower tracks, sensor readings and PID control experiments.','SIMULATION'],['KOP41','AI · Recycling','An intelligent waste-sorting project focused on recognizing waste types with computer vision and AI.','AI'],['Kodlantiring','Education · Gamification','A learning and activity concept combining coding, navigation and problem solving.','EDUCATION'],['PARS Robot Team','Robotics · Competition','Robots developed with students, technical preparation and national/international competition experience.','TEAM'],['ROBKOD','Education · Community','Expanding robotics and coding education through workshops and project-based learning.','COMMUNITY']],
+    timeline: [['2004 — Present','Ministry of National Education','Information Technologies Teacher · İzmit Vocational and Technical Anatolian High School'],['2018 — Present','ROBKOD','Founding team and board activities; vice chair for IT and Education'],['2010s — Present','Robotics & project development','Student teams, robotics workshops and national/international competitions'],['1997 — 2004','Electronics industry','R&D, production and technical service experience']],
+    credentials: 'Education', credentialsText: 'Undergraduate studies in Electronics Education and a master’s degree in Information Technologies, connecting electronics, computing and educational technology.', collab: 'Ways to collaborate', collabText: 'Teacher training · Robotics workshops · Project mentoring · Competition preparation · EdTech · Prototyping'
+  }
+};

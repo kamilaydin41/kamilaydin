@@ -1,0 +1,41 @@
+# Kamil Aydın — Personal Portfolio
+
+Responsive, bilingual (Turkish/English) personal portfolio built with Next.js App Router, TypeScript and custom CSS. Designed for Vercel deployment.
+
+## Local development
+
+```bash
+npm install
+cp .env.example .env.local
+npm run dev
+```
+
+Open http://localhost:3000.
+
+## Contact form setup (Resend)
+
+1. Create a Resend account and API key: https://resend.com
+2. Verify a domain and sender address in Resend.
+3. Set these environment variables in `.env.local` and in Vercel Project → Settings → Environment Variables:
+   - `RESEND_API_KEY`
+   - `CONTACT_FROM_EMAIL` (must be a verified sender)
+   - `CONTACT_TO_EMAIL` (the inbox that receives messages; configured as `kamilaydin41@gmail.com` in `.env.example`)
+4. Redeploy after setting Vercel variables.
+
+The contact API validates input server-side, uses a honeypot field, and does not expose the API key to the browser. For a high-traffic public launch, add an edge rate limiter (e.g. Upstash) and CAPTCHA/Turnstile.
+
+## Vercel deployment
+
+Import this folder as a new GitHub repository, then import that repository into Vercel. Framework preset: Next.js. Build command and output settings can remain at defaults. Add the three Resend environment variables before the production deployment.
+
+## Before public launch
+
+- Replace `https://example.com` in `app/layout.tsx` with the final domain.
+- Add the confirmed contact email and social profile URLs.
+- Kamil Aydın’s approved portrait is included at `public/kamil-aydin.webp`.
+- Confirm biography, dates, education details and project descriptions.
+- Add real project/demo links when available.
+
+## Notes
+
+Version: 1.0.2 (approved portrait integrated; contact inbox configured). Public achievements are described as team achievements under mentorship, not as individual awards. The project cards are portfolio summaries and do not imply that live demo links are already configured.
