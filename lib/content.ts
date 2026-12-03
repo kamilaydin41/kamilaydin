@@ -12,7 +12,7 @@ export const content = {
     projectsTitle: 'Fikirden ürüne dönüşen çalışmalar', projectsSub: 'Eğitim, mühendislik ve yazılımı bir araya getiren seçili proje alanları.',
     experienceTitle: 'Deneyim ve yolculuk', contactTitle: 'Bir fikriniz mi var? Birlikte geliştirelim.',
     contactText: 'Eğitim, danışmanlık, atölye, proje ortaklığı veya teknoloji geliştirme konularında bana ulaşabilirsiniz.',
-    name: 'Adınız', email: 'E-posta adresiniz', subject: 'Konu', message: 'Mesajınız', send: 'Mesajı gönder', sending: 'Gönderiliyor…', success: 'Mesajınız başarıyla iletildi. Teşekkür ederim.', error: 'Mesaj gönderilemedi. Lütfen daha sonra tekrar deneyin veya e-posta ile ulaşın.',
+    name: 'Adınız', email: 'E-posta adresiniz', subject: 'Konu', message: 'Mesajınız', send: 'Mesajı gönder', sending: 'Gönderiliyor…', success: 'Mesajınız başarıyla iletildi. Teşekkür ederim.', error: 'Mesaj gönderilemedi. Lütfen daha sonra tekrar deneyin veya e-posta ile ulaşın.', mailFallback: 'E-posta uygulamanız mesaj hazır şekilde açılmalı. Bana ulaşmak için taslak mesajı gönderin.',
     footer: 'Merak et. Tasarla. Üret. Paylaş.',
     expertise: [
       ['Eğitim & Mentorluk','Bilişim teknolojileri, öğretmen eğitimleri, öğrenci mentorlugu ve uygulamalı atölyeler.','01'],

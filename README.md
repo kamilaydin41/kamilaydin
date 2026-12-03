@@ -49,3 +49,7 @@ The contact form sends through Resend when the three server-side environment var
 ## Featured projects
 
 The portfolio gallery features only Kodlantiring, e-Kodlantiring, PARS Robot Team and ROBKOD. GitHub and Vercel are deployment platforms, not portfolio projects.
+
+
+### v1.0.5
+- İletişim formunun Türkçe dil metinlerine mailFallback eklendi; TypeScript derleme hatası giderildi.
