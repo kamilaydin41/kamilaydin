@@ -57,3 +57,8 @@ The portfolio gallery features only Kodlantiring, e-Kodlantiring, PARS Robot Tea
 
 ## v1.0.6
 - Contact form no longer opens the visitor’s local email application. Messages are sent through the website API using Resend; configuration errors are shown on the page.
+
+
+## Contact form (v1.0.7)
+
+The contact form submits directly from the browser to Web3Forms. Add `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` in Vercel for Production, Preview, and Development, then redeploy. The Web3Forms access key is designed to be used in client-side code.

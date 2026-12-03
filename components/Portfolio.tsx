@@ -16,16 +16,35 @@ export default function Portfolio() {
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault(); setBusy(true); setStatus('');
     const form = e.currentTarget;
-    const data = Object.fromEntries(new FormData(form).entries());
+    const formData = new FormData(form);
+    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
     try {
-      const res = await fetch('/api/contact', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...data, lang}) });
+      if (!accessKey) throw new Error('Web3Forms access key is not configured');
+      // Honeypot: ignore automated submissions without contacting the provider.
+      if (String(formData.get('website') ?? '').trim()) {
+        setStatus(t.success);
+        form.reset();
+        return;
+      }
+      formData.delete('website');
+      formData.append('access_key', accessKey);
+      formData.append('from_name', 'Kamil Aydın Portfolio');
+      formData.set('subject', `Web sitesi iletişim: ${String(formData.get('subject') ?? '')}`);
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: formData,
+      });
       const json = await res.json();
-      if (!res.ok) {
+      if (!res.ok || !json.success) {
+        console.error('Web3Forms submission failed:', json);
         setStatus(t.error);
         return;
       }
-      setStatus(t.success); form.reset();
-    } catch {
+      setStatus(t.success);
+      form.reset();
+    } catch (error) {
+      console.error('Contact form error:', error);
       setStatus(t.error);
     }
     finally { setBusy(false); }
