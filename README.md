@@ -62,3 +62,9 @@ The portfolio gallery features only Kodlantiring, e-Kodlantiring, PARS Robot Tea
 ## Contact form (v1.0.7)
 
 The contact form submits directly from the browser to Web3Forms. Add `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` in Vercel for Production, Preview, and Development, then redeploy. The Web3Forms access key is designed to be used in client-side code.
+
+
+## v1.0.8
+- Added a bilingual Achievements & Publications section.
+- Added the co-authored book “Pico Sanatı – Raspberry Pi Pico”.
+- Added sourced 2019, 2022, 2023 and 2024 robotics competition results, carefully attributed to the student teams and mentoring role.
