@@ -47,26 +47,26 @@ The contact form sends through Resend when the three server-side environment var
 The portfolio gallery features only Kodlantiring, e-Kodlantiring, PARS Robot Team and ROBKOD. GitHub and Vercel are deployment platforms, not portfolio projects.
 
 
-### v1.0.5
+### v1.0.22
 - İletişim formunun Türkçe dil metinlerine mailFallback eklendi; TypeScript derleme hatası giderildi.
 
 
-## v1.0.6
+## v1.0.22
 - Contact form no longer opens the visitor’s local email application. Messages are sent through the website API using Resend; configuration errors are shown on the page.
 
 
-## Contact form (v1.0.7)
+## Contact form (v1.0.22)
 
 The contact form submits directly from the browser to Web3Forms. Add `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` in Vercel for Production, Preview, and Development, then redeploy. The Web3Forms access key is designed to be used in client-side code.
 
 
-## v1.0.8
+## v1.0.22
 - Added a bilingual Achievements & Publications section.
 - Added the co-authored book “Pico Sanatı – Raspberry Pi Pico”.
 - Added sourced 2019, 2022, 2023 and 2024 robotics competition results, carefully attributed to the student teams and mentoring role.
 
 
-## v1.0.10
+## v1.0.22
 - Removed source links from the Achievements & Publications section.
 - Confirmed book author display: Alper Köseoğlu · Bülent Yüksel · Kamil Aydın.
 
@@ -76,6 +76,6 @@ Version 1.0.11: refreshed the Achievements & Publications section with year-led 
 Version 1.0.13: removed the Projects section from the navigation and page; rebuilt Professional Experience and Education from the supplied CV image, in Turkish and English.
 
 
-## v1.0.18
+## v1.0.22
 - Removed the decorative Raspberry Pi Pico cover graphic from the publication section.
 - Publication details now use a clean, full-width text layout.
