@@ -79,3 +79,7 @@ Version 1.0.13: removed the Projects section from the navigation and page; rebui
 ## v1.0.22
 - Removed the decorative Raspberry Pi Pico cover graphic from the publication section.
 - Publication details now use a clean, full-width text layout.
+
+
+## v1.0.23
+- Improved mobile hero layout: portrait, metadata, and statistics now flow vertically without overlap.
