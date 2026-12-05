@@ -74,3 +74,8 @@ The contact form submits directly from the browser to Web3Forms. Add `NEXT_PUBLI
 Version 1.0.11: refreshed the Achievements & Publications section with year-led cards, removed decorative serial numbers, and expanded the Turkish and English achievement records.
 
 Version 1.0.13: removed the Projects section from the navigation and page; rebuilt Professional Experience and Education from the supplied CV image, in Turkish and English.
+
+
+## v1.0.18
+- Removed the decorative Raspberry Pi Pico cover graphic from the publication section.
+- Publication details now use a clean, full-width text layout.

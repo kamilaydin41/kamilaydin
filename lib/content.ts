@@ -18,10 +18,10 @@ export const content = {
       ['2025','MRC Global Robot Olimpiyatları','PARS Robot Takımımızın dereceleri: 1 birincilik, 2 ikincilik, 1 üçüncülük, 2 dördüncülük ve 1 beşincilik.','YUNANİSTAN · GİRİT'],
       ['2024','MRC Uluslararası Robot Olimpiyatları','PARS Robot Takımımız ARCHERY, RALLY Non-LEGO, WRESTLING MINI, MARATHON Non-LEGO ve WRESTLING Non-LEGO kategorilerinde 1 birincilik, 1 ikincilik, 2 üçüncülük ve 2 dördüncülük kupası kazandı.','YUNANİSTAN · HERAKLION'],
       ['2023','MRC Uluslararası Robot Olimpiyatları','Okul robot takımımız Rally kategorisinde birincilik elde etti.','YUNANİSTAN'],
-      ['2014','Uluslararası Bilişim Olimpiyatı (E-BİKO)','Danışmanlığını yaptığım Secure Team projesi, Ortaöğretim Yazılım Geliştirme kategorisinde bronz madalya kazandı.','ULUSLARARASI'],
       ['2022','Kodelig – Medikal Sistemler','Öğrencilerimle geliştirdiğimiz Sit-Art projesiyle birincilik.','KOCAELİ · TÜRKİYE'],
       ['2019','Genç Şehir Proje Yarışması','Kentleşme kategorisinde üçüncülük.','TÜRKİYE'],
       ['2019','13. Uluslararası MEB Robot Yarışması','İZROBOİD robotu, İnsansı Robot kategorisinde Türkiye 4.’sü oldu.','TÜRKİYE']
+      ['2014','Uluslararası Bilişim Olimpiyatı (E-BİKO)','Danışmanlığını yaptığım Secure Team projesi, Ortaöğretim Yazılım Geliştirme kategorisinde bronz madalya kazandı.','ULUSLARARASI'],
     ],
     experienceTitle: 'İş deneyimi ve eğitim', contactTitle: 'Bir fikriniz mi var? Birlikte geliştirelim.',
     contactText: 'Eğitim, danışmanlık, atölye, proje ortaklığı veya teknoloji geliştirme konularında bana ulaşabilirsiniz.',
@@ -73,10 +73,10 @@ export const content = {
       ['2025','MRC Global Robot Olympiad','Our PARS Robot Team earned 1 first place, 2 second places, 1 third place, 2 fourth places and 1 fifth place.','GREECE · CRETE'],
       ['2024','MRC International Robot Olympiad','Across ARCHERY, RALLY Non-LEGO, WRESTLING MINI, MARATHON Non-LEGO and WRESTLING Non-LEGO: 1 first-place, 1 second-place, 2 third-place and 2 fourth-place trophies.','GREECE · HERAKLION'],
       ['2023','MRC International Robot Olympiad','Our school robotics team won first place in the Rally category.','GREECE'],
-      ['2014','International Informatics Olympiad (E-BİKO)','The Secure Team project, mentored by me, won a bronze medal in the Secondary Education Software Development category.','INTERNATIONAL'],
       ['2022','Kodelig – Medical Systems','First place with the Sit-Art project developed with my students.','KOCAELI · TÜRKİYE'],
       ['2019','Young City Project Competition','Third place in the Urbanization category.','TÜRKİYE'],
       ['2019','13th International MEB Robot Competition','The İZROBOİD robot placed 4th in the Humanoid Robot category in Türkiye.','TÜRKİYE']
+      ['2014','International Informatics Olympiad (E-BİKO)','The Secure Team project, mentored by me, won a bronze medal in the Secondary Education Software Development category.','INTERNATIONAL'],
     ],
     experienceTitle: 'Professional Experience & Education', contactTitle: 'Have an idea? Let’s build it together.', contactText: 'Feel free to reach out about education, mentoring, workshops, project partnerships or technology development.',
     name: 'Your name', email: 'Your email', subject: 'Subject', message: 'Your message', send: 'Send message', sending: 'Sending…', success: 'Your message has been sent. Thank you.', error: 'Your message could not be sent. Please check the form and try again.', footer: 'Stay curious. Design. Build. Share.',
