@@ -73,3 +73,6 @@ The contact form submits directly from the browser to Web3Forms. Add `NEXT_PUBLI
 ## v1.0.10
 - Removed source links from the Achievements & Publications section.
 - Confirmed book author display: Alper Köseoğlu · Bülent Yüksel · Kamil Aydın.
+
+
+Version 1.0.11: refreshed the Achievements & Publications section with year-led cards, removed decorative serial numbers, and expanded the Turkish and English achievement records.
