@@ -11,7 +11,7 @@ export const content = {
     expertiseTitle: 'Birden fazla disiplini bir araya getiren yaklaşım',
     projectsTitle: 'Fikirden ürüne dönüşen çalışmalar', projectsSub: 'Eğitim, mühendislik ve yazılımı bir araya getiren seçili proje alanları.',
     achievementsTitle: 'Öğrencilerimle birlikte elde ettiğimiz başarılar', achievementsSub: 'Ulusal ve uluslararası robotik yarışmalarda takım danışmanlığı ve proje geliştirme çalışmaları.',
-    publicationTitle: 'Yayın', publicationSubtitle: 'Ortak yazar olarak katkı sunduğum teknik kaynak.', bookTitle: 'Pico Sanatı – Raspberry Pi Pico', bookAuthors: 'Alper Köseoğlu · Bülent Yüksel · Kamil Aydın · Yasin Koçman', bookMeta: 'Tenha Yayınları · 2025 · Türkçe · 66 sayfa', bookDescription: 'Raspberry Pi Pico platformunu tanıtan, mikrodenetleyici ve gömülü sistem uygulamalarına yönelik Türkçe teknik başvuru kitabı.', bookLink: 'Kitap bilgilerini incele',
+    publicationTitle: 'Yayın', publicationSubtitle: 'Ortak yazar olarak katkı sunduğum teknik kaynak.', bookTitle: 'Pico Sanatı – Raspberry Pi Pico', bookAuthors: 'Alper Köseoğlu · Bülent Yüksel · Kamil Aydın · Yasin Koçman', bookMeta: 'Dil: Türkçe | Sayfa Sayısı: 66', bookDescription: 'Raspberry Pi Pico mikrodenetleyicisini temel alan bu kitap, gömülü sistemler, elektronik, robotik ve programlama alanlarında uygulama geliştirmek isteyenler için hazırlanmıştır. Raspberry Pi Pico'nun donanım mimarisini ve kullanım özelliklerini anlaşılır, sistematik ve uygulama odaklı bir yaklaşımla ele alan eser; öğrenciler, eğitimciler, maker topluluğu ve teknoloji meraklıları için temel bir başvuru kaynağı niteliğindedir.', bookLink: 'Kitap bilgilerini incele',
     achievements: [
       ['2026','MRC Global Robot Olimpiyatları','PARS Robot Takımımız ülkemize 1 birincilik, 1 ikincilik, 2 üçüncülük ve 1 dördüncülük derecesi kazandırdı.','YUNANİSTAN · GİRİT'],
       ['2026','Özel Adem Ceylan Final Teknik Koleji Geleneksel Robot Yarışması','Bluetooth Kontrollü Arazi Aracı kategorisinde (Ortaokul Seviyesi) ikincilik.','TÜRKİYE'],
@@ -20,6 +20,7 @@ export const content = {
       ['2023','MRC Uluslararası Robot Olimpiyatları','Okul robot takımımız Rally kategorisinde birincilik elde etti.','YUNANİSTAN'],
       ['2014','Uluslararası Bilişim Olimpiyatı (E-BİKO)','Danışmanlığını yaptığım Secure Team projesi, Ortaöğretim Yazılım Geliştirme kategorisinde bronz madalya kazandı.','ULUSLARARASI'],
       ['2022','Kodelig – Medikal Sistemler','Öğrencilerimle geliştirdiğimiz Sit-Art projesiyle birincilik.','KOCAELİ · TÜRKİYE'],
+      ['2019','Genç Şehir Proje Yarışması','Kentleşme kategorisinde üçüncülük.','TÜRKİYE'],
       ['2019','13. Uluslararası MEB Robot Yarışması','İZROBOİD robotu, İnsansı Robot kategorisinde Türkiye 4.’sü oldu.','TÜRKİYE']
     ],
     experienceTitle: 'İş deneyimi ve eğitim', contactTitle: 'Bir fikriniz mi var? Birlikte geliştirelim.',
@@ -65,7 +66,7 @@ export const content = {
     aboutTitle: 'More than teaching technology — we build it together.',
     aboutText: 'My professional journey began at the intersection of electronics and information technologies. In classrooms, workshops and competitions, I guide students as they turn ideas into working prototypes and real projects. To me, education is a journey that starts with curiosity and grows through making.',
     expertiseTitle: 'Connecting disciplines through hands-on learning', projectsTitle: 'From ideas to real-world projects', projectsSub: 'Selected work combining education, engineering and software.',
-    achievementsTitle: 'Achievements built with my students', achievementsSub: 'Mentoring teams and developing projects for national and international robotics competitions.', publicationTitle: 'Publication', publicationSubtitle: 'A technical reference book I co-authored.', bookTitle: 'The Art of Pico – Raspberry Pi Pico', bookAuthors: 'Alper Köseoğlu · Bülent Yüksel · Kamil Aydın · Yasin Koçman', bookMeta: 'Tenha Publishing · 2025 · Turkish · 66 pages', bookDescription: 'A Turkish technical guide introducing the Raspberry Pi Pico platform and microcontroller and embedded-systems applications.', bookLink: 'View book details',
+    achievementsTitle: 'Achievements built with my students', achievementsSub: 'Mentoring teams and developing projects for national and international robotics competitions.', publicationTitle: 'Publication', publicationSubtitle: 'A technical reference book I co-authored.', bookTitle: 'The Art of Pico – Raspberry Pi Pico', bookAuthors: 'Alper Köseoğlu · Bülent Yüksel · Kamil Aydın · Yasin Koçman', bookMeta: 'Language: Turkish | Pages: 66', bookDescription: 'This book is based on the Raspberry Pi Pico microcontroller and is designed for readers who want to develop applications in embedded systems, electronics, robotics and programming. It presents the hardware architecture and features of Raspberry Pi Pico in a clear, systematic and hands-on way, serving as a fundamental reference for students, educators, the maker community and technology enthusiasts.', bookLink: 'View book details',
     achievements: [
       ['2026','MRC Global Robot Olympiad','Our PARS Robot Team earned 1 first place, 1 second place, 2 third places and 1 fourth place for Türkiye.','GREECE · CRETE'],
       ['2026','Özel Adem Ceylan Final Technical College Traditional Robot Competition','Second place in the Bluetooth-Controlled All-Terrain Vehicle category (Middle School Level).','TÜRKİYE'],
@@ -74,6 +75,7 @@ export const content = {
       ['2023','MRC International Robot Olympiad','Our school robotics team won first place in the Rally category.','GREECE'],
       ['2014','International Informatics Olympiad (E-BİKO)','The Secure Team project, mentored by me, won a bronze medal in the Secondary Education Software Development category.','INTERNATIONAL'],
       ['2022','Kodelig – Medical Systems','First place with the Sit-Art project developed with my students.','KOCAELI · TÜRKİYE'],
+      ['2019','Young City Project Competition','Third place in the Urbanization category.','TÜRKİYE'],
       ['2019','13th International MEB Robot Competition','The İZROBOİD robot placed 4th in the Humanoid Robot category in Türkiye.','TÜRKİYE']
     ],
     experienceTitle: 'Professional Experience & Education', contactTitle: 'Have an idea? Let’s build it together.', contactText: 'Feel free to reach out about education, mentoring, workshops, project partnerships or technology development.',
