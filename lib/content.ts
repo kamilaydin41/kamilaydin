@@ -1,6 +1,6 @@
 export const content = {
   tr: {
-    nav: ['Hakkımda', 'Uzmanlık', 'Projeler', 'Başarılar & Yayınlar', 'Deneyim', 'İletişim'],
+    nav: ['Hakkımda', 'Uzmanlık', 'Başarılar & Yayınlar', 'İş Deneyimi ve Eğitim', 'İletişim'],
     eyebrow: 'EĞİTİMCİ  ·  YENİLİKÇİ  ·  TEKNOLOJİ TASARIMCISI',
     headline: 'Fikirleri teknolojiye,\nteknolojiyi geleceğe dönüştürüyorum.',
     intro: 'Bilişim teknolojileri öğretmeni, robotik ve kodlama eğitmeni, proje danışmanı ve teknoloji geliştiricisi. Öğrenen, üreten ve birlikte başaran ekipler için çalışıyorum.',
@@ -22,7 +22,7 @@ export const content = {
       ['2022','Kodelig – Medikal Sistemler','Öğrencilerimle geliştirdiğimiz Sit-Art projesiyle birincilik.','KOCAELİ · TÜRKİYE'],
       ['2019','13. Uluslararası MEB Robot Yarışması','İZROBOİD robotu, İnsansı Robot kategorisinde Türkiye 4.’sü oldu.','TÜRKİYE']
     ],
-    experienceTitle: 'Deneyim ve yolculuk', contactTitle: 'Bir fikriniz mi var? Birlikte geliştirelim.',
+    experienceTitle: 'İş deneyimi ve eğitim', contactTitle: 'Bir fikriniz mi var? Birlikte geliştirelim.',
     contactText: 'Eğitim, danışmanlık, atölye, proje ortaklığı veya teknoloji geliştirme konularında bana ulaşabilirsiniz.',
     name: 'Adınız', email: 'E-posta adresiniz', subject: 'Konu', message: 'Mesajınız', send: 'Mesajı gönder', sending: 'Gönderiliyor…', success: 'Mesajınız başarıyla iletildi. Teşekkür ederim.', error: 'Mesaj gönderilemedi. Lütfen bilgilerinizi kontrol edip tekrar deneyin.',
     footer: 'Merak et. Tasarla. Üret. Paylaş.',
@@ -40,17 +40,25 @@ export const content = {
       ['PARS Robot Takımı','Robotik · Yarışma','Öğrencilerle birlikte geliştirilen robotlar, teknik hazırlık ve ulusal/uluslararası yarışma deneyimi.','TAKIM'],
       ['ROBKOD','Eğitim · Topluluk','Robotik ve kodlama eğitimlerinin yaygınlaştırılması, atölyeler ve proje tabanlı çalışmalar.','TOPLULUK']
     ],
-    timeline: [
-      ['2004 — Bugün','Millî Eğitim Bakanlığı','Bilişim Teknolojileri Öğretmeni · İzmit Mesleki ve Teknik Anadolu Lisesi'],
-      ['2018 — Bugün','ROBKOD','Kurucu ekip ve yönetim çalışmaları; Bilişim Teknolojileri ve Eğitim alanında başkan yardımcılığı'],
-      ['2010’lar — Bugün','Robotik ve proje geliştirme','Öğrenci takımları, robotik atölyeler, ulusal ve uluslararası yarışmalar'],
-      ['1997 — 2004','Elektronik sektörü','Ar-Ge, üretim ve teknik servis deneyimi']
+    workExperience: [
+      ['Kasım 1997 – Mart 2004','Ar-Ge, İmalat ve Teknik Servis','Elta – ASCA Elektronik · İzmit / Kocaeli'],
+      ['Mart 2004 – Haziran 2006','Bilişim Teknolojileri Öğretmeni','Yeşilli 19 Mayıs İlköğretim Okulu · Yeşilli / Mardin'],
+      ['Haziran 2006 – Haziran 2008','Bilişim Teknolojileri Öğretmeni · Eğitici Bilgisayar Formatör Öğretmeni','Ertuğrul Bey Mesleki ve Teknik Anadolu Lisesi; Çayıralan İlçe Millî Eğitim Müdürlüğü · Çayıralan / Yozgat'],
+      ['Haziran 2008 – Ağustos 2011','Bilişim Teknolojileri Öğretmeni','Şehit Volkan Tantürk Mesleki ve Teknik Anadolu Lisesi · Gölcük / Kocaeli'],
+      ['Ağustos 2011 – Haziran 2015','Bilişim Teknolojileri Öğretmeni','Atatürk Mesleki ve Teknik Anadolu Lisesi · İzmit / Kocaeli'],
+      ['Haziran 2015 – Devam ediyor','Bilişim Teknolojileri Öğretmeni','İzmit Mesleki ve Teknik Anadolu Lisesi · İzmit / Kocaeli']
     ],
-    credentials: 'Eğitim geçmişi', credentialsText: 'Elektronik öğretmenliği lisans eğitimi ve Bilişim Teknolojileri alanında yüksek lisans; elektronik, bilgisayar ve eğitim teknolojilerini buluşturan akademik temel.',
+    education: [
+      ['1989 – 1993','Lise','İzmit Teknik Lisesi · Elektronik'],
+      ['1994 – 1996','Ön Lisans','Kocaeli Üniversitesi, Kocaeli Meslek Yüksekokulu · Endüstriyel Elektronik'],
+      ['1997 – 2001','Lisans','Sakarya Üniversitesi, Teknik Eğitim Fakültesi · Elektronik ve Bilgisayar Eğitimi (Elektronik Öğretmenliği)'],
+      ['2021 – 2022','Yüksek Lisans','Sakarya Üniversitesi, Fen Bilimleri Enstitüsü · Bilişim Teknolojileri']
+    ],
+    credentials: 'Eğitim geçmişi', credentialsText: 'Elektronik ve bilişim alanındaki mesleki eğitimim, öğretmenlik ve teknoloji geliştirme çalışmalarımın temelini oluşturuyor.',
     collab: 'Birlikte çalışabileceğimiz alanlar', collabText: 'Öğretmen eğitimleri · Robotik atölyeler · Proje mentorlugu · Yarışma hazırlığı · Eğitim teknolojileri · Prototip geliştirme'
   },
   en: {
-    nav: ['About', 'Expertise', 'Projects', 'Achievements & Publications', 'Experience', 'Contact'], eyebrow: 'EDUCATOR  ·  INNOVATOR  ·  TECHNOLOGY DESIGNER',
+    nav: ['About', 'Expertise', 'Achievements & Publications', 'Experience & Education', 'Contact'], eyebrow: 'EDUCATOR  ·  INNOVATOR  ·  TECHNOLOGY DESIGNER',
     headline: 'Turning ideas into technology,\nand technology into the future.',
     intro: 'IT teacher, robotics and coding educator, project mentor and technology developer. I work with teams that learn, build and achieve together.',
     work: 'Explore my work', contact: 'Get in touch', stat1: 'Teaching since 2004', stat2: 'Robotics & technology', stat3: 'National & international projects',
@@ -68,11 +76,24 @@ export const content = {
       ['2022','Kodelig – Medical Systems','First place with the Sit-Art project developed with my students.','KOCAELI · TÜRKİYE'],
       ['2019','13th International MEB Robot Competition','The İZROBOİD robot placed 4th in the Humanoid Robot category in Türkiye.','TÜRKİYE']
     ],
-    experienceTitle: 'Experience & journey', contactTitle: 'Have an idea? Let’s build it together.', contactText: 'Feel free to reach out about education, mentoring, workshops, project partnerships or technology development.',
+    experienceTitle: 'Professional Experience & Education', contactTitle: 'Have an idea? Let’s build it together.', contactText: 'Feel free to reach out about education, mentoring, workshops, project partnerships or technology development.',
     name: 'Your name', email: 'Your email', subject: 'Subject', message: 'Your message', send: 'Send message', sending: 'Sending…', success: 'Your message has been sent. Thank you.', error: 'Your message could not be sent. Please check the form and try again.', footer: 'Stay curious. Design. Build. Share.',
     expertise: [['Education & Mentoring','IT education, teacher training, student mentoring and hands-on workshops.','01'],['Robotics & Embedded Systems','Arduino, Raspberry Pi, ESP32, sensors, autonomous robots and prototyping.','02'],['Software & EdTech','Web and mobile apps, simulators, learning experiences and digital products.','03'],['Cybersecurity & Networking','Networking, Linux, cybersecurity fundamentals and practical labs.','04'],['Design & Making','3D design, electronic boards, product ideas and maker culture.','05'],['Projects & Competition Mentoring','Team building, technical preparation, project development and competitions.','06']],
     projects: [['Kodlantiring','Education · Gamification','A learning and activity concept combining coding, navigation and problem solving.','EDUCATION'],['e-Kodlantiring','Digital education · Smart city','The Smart City Explorers project bringing coding, discovery, navigation and problem solving into a digital experience.','DIGITAL PROJECT'],['PARS Robot Team','Robotics · Competition','Robots developed with students, technical preparation and national/international competition experience.','TEAM'],['ROBKOD','Education · Community','Expanding robotics and coding education through workshops and project-based learning.','COMMUNITY']],
-    timeline: [['2004 — Present','Ministry of National Education','Information Technologies Teacher · İzmit Vocational and Technical Anatolian High School'],['2018 — Present','ROBKOD','Founding team and board activities; vice chair for IT and Education'],['2010s — Present','Robotics & project development','Student teams, robotics workshops and national/international competitions'],['1997 — 2004','Electronics industry','R&D, production and technical service experience']],
-    credentials: 'Education', credentialsText: 'Undergraduate studies in Electronics Education and a master’s degree in Information Technologies, connecting electronics, computing and educational technology.', collab: 'Ways to collaborate', collabText: 'Teacher training · Robotics workshops · Project mentoring · Competition preparation · EdTech · Prototyping'
+    workExperience: [
+      ['November 1997 – March 2004','R&D, Manufacturing & Technical Service','Elta – ASCA Electronics · İzmit / Kocaeli'],
+      ['March 2004 – June 2006','Information Technologies Teacher','Yeşilli 19 Mayıs Primary School · Yeşilli / Mardin'],
+      ['June 2006 – June 2008','Information Technologies Teacher · ICT Coordinator Teacher','Ertuğrul Bey Vocational and Technical Anatolian High School; Çayıralan District Directorate of National Education · Yozgat'],
+      ['June 2008 – August 2011','Information Technologies Teacher','Şehit Volkan Tantürk Vocational and Technical Anatolian High School · Gölcük / Kocaeli'],
+      ['August 2011 – June 2015','Information Technologies Teacher','Atatürk Vocational and Technical Anatolian High School · İzmit / Kocaeli'],
+      ['June 2015 – Present','Information Technologies Teacher','İzmit Vocational and Technical Anatolian High School · İzmit / Kocaeli']
+    ],
+    education: [
+      ['1989 – 1993','High School','İzmit Technical High School · Electronics'],
+      ['1994 – 1996','Associate Degree','Kocaeli University, Vocational School · Industrial Electronics'],
+      ['1997 – 2001','Bachelor’s Degree','Sakarya University, Faculty of Technical Education · Electronics and Computer Education (Electronics Teaching)'],
+      ['2021 – 2022','Master’s Degree','Sakarya University, Graduate School of Natural and Applied Sciences · Information Technologies']
+    ],
+    credentials: 'Education', credentialsText: 'Professional education in electronics and information technologies forms the foundation of my teaching and technology development work.', collab: 'Ways to collaborate', collabText: 'Teacher training · Robotics workshops · Project mentoring · Competition preparation · EdTech · Prototyping'
   }
 };

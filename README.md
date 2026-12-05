@@ -12,21 +12,17 @@ npm run dev
 
 Open http://localhost:3000.
 
-## Contact form setup (Resend)
+## Contact form setup (Web3Forms)
 
-1. Create a Resend account and API key: https://resend.com
-2. Verify a domain and sender address in Resend.
-3. Set these environment variables in `.env.local` and in Vercel Project → Settings → Environment Variables:
-   - `RESEND_API_KEY`
-   - `CONTACT_FROM_EMAIL` (must be a verified sender)
-   - `CONTACT_TO_EMAIL` (the inbox that receives messages; configured as `kamilaydin41@gmail.com` in `.env.example`)
-4. Redeploy after setting Vercel variables.
+The contact form sends messages directly to Web3Forms from the browser. Set this variable in Vercel Project → Settings → Environment Variables:
 
-The contact API validates input server-side, uses a honeypot field, and does not expose the API key to the browser. For a high-traffic public launch, add an edge rate limiter (e.g. Upstash) and CAPTCHA/Turnstile.
+- `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` (the Access Key generated for your Web3Forms form)
+
+Enable it for Production, Preview and Development, then redeploy. The key is intended for client-side form submissions by Web3Forms.
 
 ## Vercel deployment
 
-Import this folder as a new GitHub repository, then import that repository into Vercel. Framework preset: Next.js. Build command and output settings can remain at defaults. Add the three Resend environment variables before the production deployment.
+Import this folder as a new GitHub repository, then import that repository into Vercel. Framework preset: Next.js. Build command and output settings can remain at defaults. Add `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` before the production deployment.
 
 ## Before public launch
 
@@ -76,3 +72,5 @@ The contact form submits directly from the browser to Web3Forms. Add `NEXT_PUBLI
 
 
 Version 1.0.11: refreshed the Achievements & Publications section with year-led cards, removed decorative serial numbers, and expanded the Turkish and English achievement records.
+
+Version 1.0.12: removed the Projects section from the navigation and page; rebuilt Professional Experience and Education from the supplied CV image, in Turkish and English.
